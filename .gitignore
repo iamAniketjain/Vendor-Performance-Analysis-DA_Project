@@ -1,0 +1,16 @@
+# Ignore Power BI, data, and cache files
+*.pbix
+*.csv
+*.db
+
+# Ignore Python, Jupyter, and system files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.log
+
+# Ignore environment and VS Code settings
+.env
+.vscode/
